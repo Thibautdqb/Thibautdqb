@@ -4,7 +4,7 @@
   <rect x="28" y="0.5" width="56" height="2" rx="1" fill="url(#acc)"/>
   <text x="28" y="40" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="2">DATA · LIVE SINCE 2026-11-08</text>
   <circle cx="786" cy="36" r="4" fill="#34d399"><animate attributeName="opacity" values="1;0.3;1" dur="2.6s" repeatCount="indefinite"/></circle>
-  <text x="772" y="40" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.5" text-anchor="end">★ 0 · updated 2026-11-09</text>
+  <text x="772" y="40" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.5" text-anchor="end">★ 1 · updated 2026-11-09</text>
   <text x="26" y="92" fill="#f0f3f6" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-1.2">polymarket-rewards</text>
   <text x="403.5" y="91" fill="url(#acc)" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600">reward-rate history</text>
   <rect x="28" y="116" width="307" height="36" rx="8" fill="none" stroke="#222a36"/>
