@@ -75,6 +75,19 @@ of verified trade data.
 
 <div align="center">
 
+<a href="https://github.com/Thibautdqb/donor-reactivation-model"><picture><source media="(prefers-color-scheme: light)" srcset="assets/generated/donor-reactivation-light.svg" /><img width="100%" src="assets/generated/donor-reactivation.svg" alt="donor-reactivation-model: which lapsed donors a charity should write to" /></picture></a>
+
+picks which lapsed donors a charity should write to so that the campaign pays for itself. A gradient boosting
+model and an amount model rank donors by expected return in euros, after removing a hidden leak in the gift
+history. On a campaign it had never seen, writing to the top 30% turns a €1,974 loss into a €4,208 profit.
+Named best project of the class at IÉSEG.
+
+</div>
+
+<div align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/generated/divider-light.svg" /><img width="100%" src="assets/generated/divider.svg" alt="" /></picture></div>
+
+<div align="center">
+
 <a href="https://github.com/Thibautdqb/pytorchgrind"><picture><source media="(prefers-color-scheme: light)" srcset="assets/generated/pytorchgrind-light.svg" /><img width="100%" src="assets/generated/pytorchgrind.svg" alt="pytorchgrind: learning PyTorch by building" /></picture></a>
 
 a hands-on PyTorch practice repository: tensors and autograd, gradient descent visualised in 3D, computation

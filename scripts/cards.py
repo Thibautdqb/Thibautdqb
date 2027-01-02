@@ -4,7 +4,7 @@
 
 Run daily by .github/workflows/cards.yml. Standard library only; every number comes from the GitHub or
 PyPI API. Draws: the project cards (elessar, polymarket-rewards-archive, volatility-engine,
-pytorchgrind), the elessar badges and the ridgeline divider.
+donor-reactivation-model, pytorchgrind), the elessar badges and the ridgeline divider.
 """
 
 from __future__ import annotations
@@ -108,6 +108,13 @@ def volatility(t: dict) -> str:
                 f"★ {repo.get('stargazers_count', 0)} · updated {(repo.get('pushed_at') or '')[:10]}", True)
 
 
+def donors(t: dict) -> str:
+    repo = get(f"https://api.github.com/repos/{USER}/donor-reactivation-model") or {}
+    return card(t, "Case study · best project of the class", "donor-reactivation", "who to write to, in euros",
+                "$", "jupyter notebook donor_model.ipynb", "hurdle model · lift · profit",
+                f"★ {repo.get('stargazers_count', 0)} · updated {(repo.get('pushed_at') or '')[:10]}", False)
+
+
 def pytorchgrind(t: dict) -> str:
     repo = get(f"https://api.github.com/repos/{USER}/pytorchgrind") or {}
     return card(t, "Learning lab", "pytorchgrind", "learning PyTorch by building",
@@ -175,7 +182,7 @@ def main() -> None:
         old.unlink()
     for theme, t in THEMES.items():
         suffix = "" if theme == "dark" else "-light"
-        for name, draw in (("elessar", elessar), ("polymarket-rewards", rewards), ("volatility-engine", volatility), ("pytorchgrind", pytorchgrind), ("divider", divider)):
+        for name, draw in (("elessar", elessar), ("polymarket-rewards", rewards), ("volatility-engine", volatility), ("donor-reactivation", donors), ("pytorchgrind", pytorchgrind), ("divider", divider)):
             (OUT / f"{name}{suffix}.svg").write_text(draw(t), encoding="utf-8")
         for name, svg in badges(t).items():
             (OUT / f"{name}{suffix}.svg").write_text(svg, encoding="utf-8")
